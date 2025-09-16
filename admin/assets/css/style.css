@@ -1,0 +1,40 @@
+body {
+    font-family: 'Cairo', sans-serif;
+}
+
+.sidebar {
+    width: 280px;
+    background-color: var(--bs-tertiary-bg);
+    flex-shrink: 0;
+}
+
+.sidebar .nav-link {
+    color: var(--bs-secondary-color);
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    color: var(--bs-emphasis-color);
+    background-color: var(--bs-secondary-bg);
+}
+
+.sidebar .nav-link.active {
+    color: #fff;
+    background-color: var(--bs-primary);
+}
+
+.main-content {
+    background-color: var(--bs-body-bg);
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.rounded-4 {
+    border-radius: 1rem !important;
+}
+
+.modal-content {
+     border-radius: 1rem !important;
+}
+

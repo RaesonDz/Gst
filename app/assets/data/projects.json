@@ -1,0 +1,45 @@
+[
+    {
+        "id": "project-one",
+        "title": {
+            "ar": "مولد الألوان",
+            "en": "Color Palette Generator"
+        },
+        "description": {
+            "ar": "أداة بسيطة لتوليد لوحات ألوان متناسقة لمشاريعك. يمكنك نسخ أكواد الألوان بسهولة.",
+            "en": "A simple tool to generate consistent color palettes for your projects. You can easily copy color codes."
+        },
+        "image": "../../../project-placeholder.png",
+        "tags": ["JavaScript", "CSS", "Utility"],
+        "url": "#"
+    },
+    {
+        "id": "project-two",
+        "title": {
+            "ar": "محول الماركداون",
+            "en": "Markdown Converter"
+        },
+        "description": {
+            "ar": "حول نصوص الماركداون إلى HTML مباشرة في المتصفح مع معاينة فورية.",
+            "en": "Convert Markdown text to HTML directly in the browser with an instant preview."
+        },
+        "image": "../../../project-placeholder.png",
+        "tags": ["Converter", "Web Tool", "React"],
+        "url": "#"
+    },
+    {
+        "id": "project-three",
+        "title": {
+            "ar": "حاسبة بسيطة",
+            "en": "Simple Calculator"
+        },
+        "description": {
+            "ar": "آلة حاسبة أنيقة وبسيطة لإجراء العمليات الحسابية الأساسية بسرعة.",
+            "en": "An elegant and simple calculator for performing basic arithmetic operations quickly."
+        },
+        "image": "../../../project-placeholder.png",
+        "tags": ["Math", "Utility", "Vue.js"],
+        "url": "#"
+    }
+]
+
